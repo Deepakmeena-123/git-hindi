@@ -1,1 +1,2 @@
-hello these is the my first repo i add on GitHub
+hello these is the my first repo i add on GitHub.
+add onather file and folder to commit.
